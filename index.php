@@ -14,7 +14,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <!DOCTYPE html>
 <html>
 <head>
-    <h1>Registration Form - Version 2</h1>
+    <h1>Registration Form - Version 3</h1>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>

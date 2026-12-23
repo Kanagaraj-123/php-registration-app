@@ -2,7 +2,7 @@ replicaCount: 5
 
 image:
   repository: kanagaraj123/php-registration-app
-  tag: v2
+  tag: v3
   pullPolicy: IfNotPresent
 
 service:

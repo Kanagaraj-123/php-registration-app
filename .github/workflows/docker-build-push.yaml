@@ -25,4 +25,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: kanagaraj123/php-registration-app:v3
+          tags: kanagaraj123/php-registration-app:v4
