@@ -1,0 +1,12 @@
+replicaCount: 5
+
+image:
+  repository: kanagaraj123/php-registration-app
+  tag: v2
+  pullPolicy: IfNotPresent
+
+service:
+  type: NodePort
+  port: 80
+  targetPort: 80
+  nodePort: 30080
