@@ -27,7 +27,7 @@ $conn = new mysqli($host, $user, $password, $database, $port);
     $stmt->bind_param("sss", $name, $email, $phone);
 
     if ($stmt->execute()) {
-        $message = "Registration successful! Welcome, " .
+        $message = "Registration successful! Welcome bro, " .
                    htmlspecialchars($name, ENT_QUOTES, 'UTF-8');
     } else {
         $message = "Registration failed.";
