@@ -1,4 +1,3 @@
-cat > helm/php-registration/values.yaml <<'EOF'
 replicaCount: 5
 
 image:
@@ -18,4 +17,3 @@ database:
   name: "user_poc"
   user: "admin"
   existingSecret: "rds-db-secret"
-EOF
