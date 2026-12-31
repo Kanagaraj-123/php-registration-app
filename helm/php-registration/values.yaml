@@ -1,3 +1,4 @@
+cat > helm/php-registration/values.yaml <<'EOF'
 replicaCount: 5
 
 image:
@@ -10,3 +11,11 @@ service:
   port: 80
   targetPort: 80
   nodePort: 30080
+
+database:
+  host: "192.168.49.1"
+  port: "3307"
+  name: "user_poc"
+  user: "admin"
+  existingSecret: "rds-db-secret"
+EOF
