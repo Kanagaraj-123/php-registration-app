@@ -2,7 +2,7 @@ replicaCount: 5
 
 image:
   repository: kanagaraj123/php-registration-app
-  tag: e52bb515859f00612c2cb1eb803710197a47b06e
+  tag: c1717d503a575bd59e2d253f2e497602f7a21891
   pullPolicy: IfNotPresent
 
 service:
